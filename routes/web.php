@@ -70,6 +70,7 @@ Route::group(['namespace' => 'App\Http\Controllers'], function () {
         // -------------------------- main dashboard ----------------------//
         Route::controller(HomeController::class)->group(function () {
             Route::get('/home', 'index')->name('home');
+            Route::get('home/chart-transaksi', 'chartTransaksi')->name('home.chart-transaksi');
             Route::get('user/profile/page', 'userProfile')->name('user/profile/page');
             Route::get('teacher/dashboard', 'teacherDashboardIndex')->name('teacher/dashboard');
             Route::get('student/dashboard', 'studentDashboardIndex')->name('student/dashboard');
